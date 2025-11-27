@@ -1,30 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "J:\\C#\\ProductManagement\\",
+  "WorkspaceRootPath": "J:\\C#\\.Net\\ProductManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|j:\\c#\\productmanagement\\productmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductManagement\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|j:\\c#\\productmanagement\\productmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductManagement\\Models\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|j:\\c#\\productmanagement\\productmanagement\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|J:\\C#\\.Net\\ProductManagement\\ProductManagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductManagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|j:\\c#\\productmanagement\\productmanagement\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|j:\\c#\\productmanagement\\productmanagement\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8741038-9703-4835-B4F3-4BFDAD2A22A3}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|J:\\C#\\ProductManagement\\ProductManagement\\Migrations\\20251109180634_firstMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Migrations\\20251109180634_firstMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductManagement\\Migrations\\20251109180634_firstMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\Brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductManagement\\Models\\Brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductManagement\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,24 +38,24 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "20251109180634_firstMigration.cs",
-              "DocumentMoniker": "J:\\C#\\ProductManagement\\ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
-              "RelativeDocumentMoniker": "ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
-              "ToolTip": "J:\\C#\\ProductManagement\\ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
-              "RelativeToolTip": "ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwCIAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Models\\AppDbContext.cs",
+              "ToolTip": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "ProductManagement\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T18:06:34.696Z",
+              "WhenOpened": "2025-11-09T17:45:29.405Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "J:\\C#\\ProductManagement\\ProductManagement\\Program.cs",
+              "DocumentMoniker": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Program.cs",
               "RelativeDocumentMoniker": "ProductManagement\\Program.cs",
-              "ToolTip": "J:\\C#\\ProductManagement\\ProductManagement\\Program.cs",
+              "ToolTip": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Program.cs",
               "RelativeToolTip": "ProductManagement\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -64,52 +64,49 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Brand.cs",
-              "DocumentMoniker": "J:\\C#\\ProductManagement\\ProductManagement\\Models\\Brand.cs",
-              "RelativeDocumentMoniker": "ProductManagement\\Models\\Brand.cs",
-              "ToolTip": "J:\\C#\\ProductManagement\\ProductManagement\\Models\\Brand.cs",
-              "RelativeToolTip": "ProductManagement\\Models\\Brand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "20251109180634_firstMigration.cs",
+              "DocumentMoniker": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
+              "ToolTip": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
+              "RelativeToolTip": "ProductManagement\\Migrations\\20251109180634_firstMigration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T17:49:46.831Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-09T18:06:34.696Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Models\\Brand.cs",
+              "ToolTip": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\Brand.cs",
+              "RelativeToolTip": "ProductManagement\\Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T17:49:46.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Category.cs",
-              "DocumentMoniker": "J:\\C#\\ProductManagement\\ProductManagement\\Models\\Category.cs",
+              "DocumentMoniker": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\Category.cs",
               "RelativeDocumentMoniker": "ProductManagement\\Models\\Category.cs",
-              "ToolTip": "J:\\C#\\ProductManagement\\ProductManagement\\Models\\Category.cs",
+              "ToolTip": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\Models\\Category.cs",
               "RelativeToolTip": "ProductManagement\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T17:47:11.105Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-09T17:47:11.105Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "J:\\C#\\ProductManagement\\ProductManagement\\Models\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "ProductManagement\\Models\\AppDbContext.cs",
-              "ToolTip": "J:\\C#\\ProductManagement\\ProductManagement\\Models\\AppDbContext.cs",
-              "RelativeToolTip": "ProductManagement\\Models\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T17:45:29.405Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "appsettings.json",
-              "DocumentMoniker": "J:\\C#\\ProductManagement\\ProductManagement\\appsettings.json",
+              "DocumentMoniker": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\appsettings.json",
               "RelativeDocumentMoniker": "ProductManagement\\appsettings.json",
-              "ToolTip": "J:\\C#\\ProductManagement\\ProductManagement\\appsettings.json",
+              "ToolTip": "J:\\C#\\.Net\\ProductManagement\\ProductManagement\\appsettings.json",
               "RelativeToolTip": "ProductManagement\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-11-09T17:24:36.145Z",
               "EditorCaption": ""

@@ -1,0 +1,10 @@
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.csproj.AssemblyReference.cache
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\rpswa.dswa.cache.json
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.GeneratedMSBuildEditorConfig.editorconfig
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.AssemblyInfoInputs.cache
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.AssemblyInfo.cs
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.csproj.CoreCompileInputs.cache
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.MvcApplicationPartsAssemblyInfo.cache
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.RazorAssemblyInfo.cache
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.RazorAssemblyInfo.cs
+J:\C#\.Net\ProductManagement3\obj\Debug\net9.0\ProductManagement3.sourcelink.json
